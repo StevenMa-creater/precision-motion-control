@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+cpp/test_motion
+cpp/t
+figures/*.npz
+cpp/vectors.txt
